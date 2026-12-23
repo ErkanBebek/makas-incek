@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://makas-incek.netlify.app/sitemap.xml
