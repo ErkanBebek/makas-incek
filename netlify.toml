@@ -1,10 +1,17 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
+# SİTE KAPALI. Açmak için publish değerini "." yap ve aşağıdaki "/*" kuralını kaldır.
+# Veritabanındaki müşteri işlemleri de ayrıca açılmalı.
 [build]
-  publish = "."
+  publish = "kapali"
 
 [[redirects]]
   from = "/README.md"
   to = "/"
   status = 302
   force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 404
